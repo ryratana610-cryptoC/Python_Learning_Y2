@@ -6,4 +6,4 @@ interests = {"Gaming","Music","Coding"}
 print(favorite_foods)
 print(video_resoluion)
 print(student)
-print(interests)
+print(interests)    
